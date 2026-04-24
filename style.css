@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.container {
+    padding: 15px;
+    margin: 10px auto;
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    width: 500px;
+    height: auto;
+    box-sizing: border-box;
+}
+
+button {
+    border-radius: 20px;
+    width: 100px;
+    height: 85px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 50px;
+    -webkit-transition-duration: 0.6s;
+    transition-duration: 0.6s;
+}
+
+#textField {
+    width: 400px;
+    height: 70px;
+    border-radius: 25px;
+    background: rgb(255, 81, 1);
+    cursor: none;
+    font-size: 50px;
+    text-align: right;
+    margin: 10px auto;
+}
+
+button:hover {
+    background: grey;
+    transform: scale(1.05);
+}
+
+h1 {
+    color: antiquewhite;
+}
+
+p {
+    color: azure;
+}
